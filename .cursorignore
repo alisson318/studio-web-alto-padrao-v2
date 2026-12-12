@@ -1,0 +1,37 @@
+# Dependencias e builds
+node_modules/
+.next/
+out/
+dist/
+build/
+.vercel/
+.turbo/
+
+# Lockfiles extensos (evita queima de tokens na indexacao)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# Assets pesados (3D, video, audio e imagens brutas)
+*.glb
+*.gltf
+*.fbx
+*.obj
+*.blend
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.psd
+*.ai
+*.fig
+public/videos/
+public/models/
+
+# Logs e ambiente
+*.log
+.DS_Store
+.env
+.env.*
