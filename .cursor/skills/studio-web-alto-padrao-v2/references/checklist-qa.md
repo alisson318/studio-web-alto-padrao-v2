@@ -25,17 +25,22 @@ Este protocolo e usado pelo **Agente Critico (Supervisor)** nos Nos 2, 3 e 5. At
 
 ---
 
-## Gate 2 - Auditoria do Hero (Final do No 3, antes do Checkpoint Humano 2)
+## Gate 2 - Auditoria do Hero (Final do No 3 / Lote 1, antes do Checkpoint Humano 2)
 
 - [ ] **Clareza em 3 segundos:** Fica obvio quem e a marca, o que oferece e qual o proximo passo?
 - [ ] **Impacto e acabamento tatil:** O Hero tem presenca de agencia (nao parece vazio, generico ou wireframe achatado de um componente 21st)?
 - [ ] **Profile coerente:** Tipografia e clima batem com Profile A ou B (sem serifa editorial default em games/retail/tech)?
 - [ ] **Hierarquia em 3 niveis:** Contraste claro entre Primary, Secondary e Tertiary?
 - [ ] **Composicao acima da dobra:** Equilibrado em desktop (1440x900 / 1280x800) e mobile (390x844)?
+- [ ] **Zero rabiscos SVG de produto:** Nenhum placeholder de produto fisico desenhado em `<svg>` via codigo (so icones UI pequenos permitidos).
+- [ ] **Zero porcentagens ficticias do 21st.dev:** Sem barras `84%` / `92%` / `94%` ou stats inventadas herdadas do template.
+- [ ] **Zero `position: fixed` vazando do Hero:** Controles internos da secao (seletores, widgets) usam `relative`/`absolute` — nao sobrepoem capitulos inferiores no scroll.
+- [ ] **Zero redundancia de marca/copy no Hero:** Sem nome da marca gigante duplicado se ja esta na Navbar; sem endereco repetido eyebrow + subheadline.
+- [ ] **CTA unico solido na dobra:** Apenas 1 botao solido na cor de destaque primaria acima da dobra.
 
 ---
 
-## Gate 3 - Auditoria Final Completa (No 5, antes da Entrega)
+## Gate 3 - Auditoria Final Completa (No 5 / Lote 3, antes da Entrega)
 
 ### A. Filtros Deterministicos (Obrigatorios)
 - [ ] `npm run build` passa sem erros.
@@ -46,6 +51,12 @@ Este protocolo e usado pelo **Agente Critico (Supervisor)** nos Nos 2, 3 e 5. At
 - [ ] **Zero cara de template de IA e zero minimalismo preguicoso:** Passou em 100% de `references/anti-ia.md` (sem blocos chapados sem vida, sem fila de cards iguais, sem achatamento do arsenal).
 - [ ] **Niche Visual Profile respeitado:** Tipografia e hierarquia coerentes com A ou B em toda a pagina.
 - [ ] **Catalogo de produtos fisicos (se aplicavel):** Cards/showcases com imagem + hover rico — **BLOQUEANTE** se for texto-only.
+- [ ] **Zero rabiscos SVG / placeholders geometricos de produto:** Nenhuma foto de produto substituida por SVG wireframe codificado.
+- [ ] **Zero porcentagens ficticias / sobras de template:** Sem barras de progresso inventadas do 21st.dev ou badges genericos.
+- [ ] **Zero buracos de grid / cards orfaos:** Bento fecha 100% por linha; vitrine padrao e multiplo exato das colunas (sem card isolado).
+- [ ] **Zero spam de CTA neon em cards:** So 1 CTA solido primario por dobra; CTAs de catalogo usam borda fina + hover.
+- [ ] **Zero `position: fixed` de secao vazando:** Nenhum controle de Hero/capitulo fixo sobrepondo secoes inferiores no scroll.
+- [ ] **Zero duplicacao de marca/horarios/endereco:** Sem headers de marca redundantes; sem horarios repetidos em blocos consecutivos de credibilidade.
 - [ ] **Zero filler conceitual em retail:** Sem bandas manifesto vazias / arte conceitual sem desejo comercial (Profile B).
 - [ ] **Ritmo de capitulos:** Secoes alternam densidade, contraste e composicao mantendo uma unica lingua visual.
 - [ ] **Footer de encerramento:** Fecha a pagina com contraste limpo e CTA claro.
