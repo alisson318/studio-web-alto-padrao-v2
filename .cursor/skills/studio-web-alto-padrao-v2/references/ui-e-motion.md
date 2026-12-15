@@ -1,16 +1,17 @@
-# Arsenal Visual (21st.dev + Open-Source) e Motion Cirurgico
+# Arsenal Visual (21st.dev + Open-Source) e Motion Cirurgico (V2.4)
 
-Consulte este arquivo no No 1 (analise de motion de referencias), no No 2 (escolha de componentes e efeitos) e no No 4 (implementacao de motion em camadas).
+Consulte no No 1 (motion de referencias), No 2 (componentes/efeitos) e No 4 (motion em camadas). Busque e anime **somente** no idioma visual do Profile ativo.
 
 ## 1. Arsenal Visual (Fim dos Componentes Simples Demais)
 
-Nao construa componentes complexos ou interativos do zero com `divs` basicas quando houver um arsenal superior disponivel:
+Nao construa componentes complexos do zero com `divs` basicas quando houver arsenal superior:
 
-- **Prioridade 1 — 21st.dev MCP (se conectado no Cursor):** Antes de codar Hero, menus interativos, Bento Grids, carrosseis, cards com spotlight/tilt ou botoes magneticos, consulte o MCP do `21st.dev` para buscar e adaptar componentes polidos para a paleta e tipografia travadas no `PROJECT_CONTEXT.md`.
-- **Prioridade 2 — Fallback Open-Source de Alto Padrao:** Se o MCP do `21st.dev` nao estiver ativo, construa componentes inspirados na qualidade de **React Bits**, **Magic UI** e **Aceternity UI** usando Tailwind + GSAP / Framer Motion.
-- **Regra Anti-Flatten (obrigatoria):** Ao puxar codigo do 21st.dev ou inspirar-se em React Bits / Magic UI / Aceternity UI, **preserve a riqueza visual do componente** — profundidade, camadas, masks, glows controlados, hover states e micro-interacoes. **Adapte apenas** brand palette (tokens hex), tipografia do Profile e copy. E BLOQUEANTE entregar uma versao "wireframe" achatada do que o arsenal oferecia.
-- **Acabamento Tatil Obrigatorio:** Evite secoes "chapadas" (apenas cor solida + texto). Adicione profundidade real: grain/noise sutil (`opacity 0.03`), hairlines (`1px`), recortes de midia/detalhe, mascaras de imagem ou micro-interacoes que respondam ao cursor/scroll.
-- **Catalogo Product-First (produtos fisicos):** Para lojas/retail/games/gear, use cards/showcases do arsenal com **imagem de produto** (real ou placeholder fotografico), hierarquia comercial e hover rico (scale, spotlight, tilt, swap de midia). Nunca substitua por lista/tabela somente texto.
+- **Prioridade 1 — 21st.dev MCP (se conectado):** Antes de Hero, menus, Bento, carrosseis, Testimonials/Reviews/Marquee (Profile B), galerias curatoriais (Profile A), cards com spotlight/tilt ou botoes magneticos, busque componentes de alto craft **alinhados ao Profile ativo** e adapte a paleta/tipografia do `PROJECT_CONTEXT.md`.
+- **Prioridade 2 — Fallback Open-Source:** Se o MCP estiver inativo, inspire-se em **React Bits**, **Magic UI** e **Aceternity UI** com Tailwind + GSAP / Framer Motion.
+- **Regra Anti-Flatten (obrigatoria):** Preserve riqueza visual, profundidade, masks, glows controlados, hover e micro-interacoes. **Adapte apenas** tokens hex, tipografia do Profile e copy. Strip para wireframe seco e BLOQUEANTE — vale para A e B.
+- **Acabamento Tatil Obrigatorio:** Evite secoes chapadas. Use grain sutil (`opacity 0.03`), hairlines (`1px`), midia tratada (zero fundo branco estourado em tema dark — §7) e micro-interacoes.
+- **Profile B — Product-First:** Cards/showcases com imagem de produto + hover rico; Reviews/Marquee reais quando houver prova.
+- **Profile A — Artwork/Project-First:** Componentes de galeria/portfolio com enquadramento curatorial amplo — nao substitua obra por bloco tipografico vazio.
 
 ## 2. Stack Padrao
 

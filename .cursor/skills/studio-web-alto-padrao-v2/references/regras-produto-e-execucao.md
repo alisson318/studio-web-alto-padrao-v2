@@ -1,6 +1,6 @@
-# Regras de Produto, Copy Comercial e Execução em Lotes (V2.3)
+# Regras de Produto, Copy Comercial e Execução em Lotes (V2.4)
 
-Este módulo corrige falhas recorrentes de geração em sites comerciais/varejo (Profile B) e protege a janela de contexto durante a construção.
+Este módulo corrige falhas recorrentes de geração (Profile A e B), define prova social contextual, harmonia de mídia e protege a janela de contexto durante a construção. Leia as seções relevantes ao Profile ativo — não misture regras de varejo em galeria nem regras editoriais em loja.
 
 ## 1. Integridade de Mídia e Proibição de "Rabiscos SVG"
 - **PROIBIÇÃO ABSOLUTA:** Nunca desenhe ilustrações geométricas/wireframe em `<svg>` via código para substituir fotos de produtos físicos (consoles, controles, action figures, jogos, peças, imóveis, pratos). SVGs codificados só são permitidos para ícones pequenos de UI (`16px–24px`), setas, logotipos vetoriais e divisores finos.
@@ -29,3 +29,15 @@ Para evitar degradação de atenção e alucinação acima de 70% de uso de cont
 - **Lote 1 (Chat 1 — Planejamento + Hero):** Pesquisa + `PROJECT_CONTEXT.md` + Fundação + Navbar + Hero + QA Gate 2 + `git commit` local -> **PAUSA**.
 - **Lote 2 (Chat 2 — Novo Chat limpo):** Lê `PROJECT_CONTEXT.md` -> Constrói apenas Capítulos 2 a 4 (Credibilidade, Categorias/Desejo, Catálogo Visual) + QA visual desktop/mobile + `git commit` local -> **PAUSA**.
 - **Lote 3 (Chat 3 — Novo Chat limpo):** Lê `PROJECT_CONTEXT.md` -> Constrói Capítulos 5 a 6 + Footer + `npm run build` + QA Gate 3 final + `git commit` local.
+
+## 6. Prova Social Contextual (Profile B vs Profile A)
+- **Proibido resumo seco:** Nunca transforme prova social em listas numeradas sem peso (`01 / 02 / 03`) ou caixas vazias de métricas.
+- **No Profile B (Varejo, Comércio Local, Serviços):** Usar um componente dedicado de **Testimonials / Reviews / Marquee** do `21st.dev` com avaliações reais completas (estrelas, nome do cliente, serviço realizado e comentário autêntico) + link direto para o Google Maps.
+- **No Profile A (Galeria de Arte, Arquitetura, Luxo, Editorial):** NÃO inserir carrosséis de "5 estrelas do Google" a menos que o cliente peça explicitamente. A credibilidade deve vir de **exposições, acervo, curadoria, imprensa, prêmios ou citações curatoriais** apresentadas com sobriedade e alto acabamento visual.
+
+## 7. Harmonia Cromática de Imagens e Ritmo Entre Seções
+- **Zero recorte branco em tema escuro:** Em layouts dark (`#07090C` ou similares), é proibido inserir imagens com fundo branco estourado sem tratamento, vinheta ou enquadramento escuro compatível.
+- **Controle de respiro vertical:** A transição entre o fim do Hero e o Capítulo 2 deve manter ritmo contínuo (`py-20` a `py-28` no desktop), sem buracos vazios excessivos no scroll.
+
+## 8. Regra Visual para Profile A (Galeria de Arte, Arquitetura e Editorial)
+- **Obra/Projeto em primeiro plano:** O Profile A usa tipografia editorial refinada e espaço negativo generoso, mas **proíbe páginas "só de texto"**. Em galerias de arte e estúdios, as obras ou projetos são o protagonista absoluto: enquadramento curatorial amplo, alta resolução, ritmo de galeria física e micro-interações táteis/suaves — nunca blocos vazios de manifesto com uma palavra solta.

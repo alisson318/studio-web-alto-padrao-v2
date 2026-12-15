@@ -1,6 +1,6 @@
-# Checklist de Auditoria do Agente Critico (Modo Adversarial)
+# Checklist de Auditoria do Agente Critico (Modo Adversarial) — V2.4
 
-Este protocolo e usado pelo **Agente Critico (Supervisor)** nos Nos 2, 3 e 5. Atue como um diretor criativo exigente de agencia premiada (Awwwards). Seu trabalho NAO e elogiar o plano ou o codigo, e encontrar falhas reais, cliches e pontos fracos antes que cheguem ao usuario.
+Este protocolo e usado pelo **Agente Critico (Supervisor)** nos Nos 2, 3 e 5. Atue como um diretor criativo exigente de agencia premiada (Awwwards). Seu trabalho NAO e elogiar o plano ou o codigo, e encontrar falhas reais, cliches e pontos fracos antes que cheguem ao usuario. Audite **somente** as regras do Profile ativo (A ou B).
 
 ## Regras de Governanca Adversarial
 
@@ -14,13 +14,14 @@ Este protocolo e usado pelo **Agente Critico (Supervisor)** nos Nos 2, 3 e 5. At
 ## Gate 1 - Auditoria de Plano (Final do No 2, antes do Checkpoint Humano 1)
 
 - [ ] **Evidencia real nos Scouts:** As decisoes citam URLs reais pesquisadas de cliente, concorrentes e referencias? Zero teatro de pesquisa?
-- [ ] **Niche Visual Profile cravado:** Profile A (Editorial/High-Ticket) ou Profile B (Retail/Product/Games/Tech) esta declarado e coerente com o nicho? Tipografia alinhada (serif ok em A; sans/display obrigatoria em B — sem broadsheet default)?
-- [ ] **Assinatura visual vs. Cliche:** A paleta e a tipografia fogem do obvio do nicho **sem** forcar cara de arquitetura/editorial em retail?
-- [ ] **Zero ambiguidade:** Fontes exatas, escala tipografica, codigos hex, grid e espacamentos estao cravados?
-- [ ] **Copy real do Hero pronta (no idioma pedido):** Headline, Subheadline, CTA principal e titulos dos capitulos estao escritos com linguagem humana e especifica?
-- [ ] **Arsenal Visual (Anti-Flatten):** Ha definicao clara de componentes de impacto (21st.dev MCP ou fallback) com compromisso de **preservar** riqueza/micro-interacoes (so adaptar paleta + copy)?
-- [ ] **Estrategia de Midia & Catalogo:** Origem real das imagens/videos? Se produtos fisicos: catalogo visual com cards/imagens + hover (nao texto-only)?
-- [ ] **Anti-filler Profile B:** Em retail/comercial, o plano evita faixas manifesto/conceito vazias (ex: uma palavra gigante sem produto/CTA)?
+- [ ] **Niche Visual Profile unico (A OU B):** Profile travado, coerente com o nicho, sem mistura de regras? Tipografia alinhada (serif ok em A; sans/display obrigatoria em B)?
+- [ ] **Assinatura visual vs. Cliche:** Paleta/tipografia fogem do obvio **sem** forcar editorial em retail nem Google-stars em galeria/luxo?
+- [ ] **Prova social contextual no plano:** B = Testimonials/Reviews reais (+ Maps); A = curadoria/imprensa/premios — sem listas `01/02/03` vazias?
+- [ ] **Zero ambiguidade:** Fontes exatas, escala tipografica, hex, grid e espacamentos cravados?
+- [ ] **Copy real do Hero pronta (no idioma pedido):** Headline, Subheadline, CTA e titulos dos capitulos humanos e especificos?
+- [ ] **Arsenal Visual (Anti-Flatten):** Componentes 21st.dev (ou fallback) do Profile ativo com compromisso de preservar riqueza/micro-interacoes?
+- [ ] **Estrategia de Midia:** Origem real; harmonia dark (sem recorte branco); B catalogo product-first; A obra/projeto-first?
+- [ ] **Anti-filler:** B sem manifesto vazio; A sem pagina so de texto / palavra solta?
 - [ ] **Flow narrativo logico:** Identidade -> Credibilidade -> Desejo -> Exploracao -> Seguranca -> Acao?
 
 ---
@@ -29,13 +30,16 @@ Este protocolo e usado pelo **Agente Critico (Supervisor)** nos Nos 2, 3 e 5. At
 
 - [ ] **Clareza em 3 segundos:** Fica obvio quem e a marca, o que oferece e qual o proximo passo?
 - [ ] **Impacto e acabamento tatil:** O Hero tem presenca de agencia (nao parece vazio, generico ou wireframe achatado de um componente 21st)?
-- [ ] **Profile coerente:** Tipografia e clima batem com Profile A ou B (sem serifa editorial default em games/retail/tech)?
+- [ ] **Profile coerente (sem mistura):** Tipografia/clima batem com o Profile ativo (sem serifa editorial default em B; sem product-urgency de B em A)?
 - [ ] **Hierarquia em 3 niveis:** Contraste claro entre Primary, Secondary e Tertiary?
 - [ ] **Composicao acima da dobra:** Equilibrado em desktop (1440x900 / 1280x800) e mobile (390x844)?
-- [ ] **Zero rabiscos SVG de produto:** Nenhum placeholder de produto fisico desenhado em `<svg>` via codigo (so icones UI pequenos permitidos).
-- [ ] **Zero porcentagens ficticias do 21st.dev:** Sem barras `84%` / `92%` / `94%` ou stats inventadas herdadas do template.
-- [ ] **Zero `position: fixed` vazando do Hero:** Controles internos da secao (seletores, widgets) usam `relative`/`absolute` — nao sobrepoem capitulos inferiores no scroll.
-- [ ] **Zero redundancia de marca/copy no Hero:** Sem nome da marca gigante duplicado se ja esta na Navbar; sem endereco repetido eyebrow + subheadline.
+- [ ] **Ritmo vertical Hero → Cap. 2:** Transicao continua (`py-20` a `py-28` desktop), sem buraco vazio excessivo no scroll.
+- [ ] **Harmonia cromatica de midia:** Em tema dark, zero imagens com fundo branco estourado sem tratamento/vinheta/enquadramento compativel.
+- [ ] **Profile A — obra/projeto first (se aplicavel):** Midia curatorial/projeto presente e dominante — nao so tipografia solta no Hero.
+- [ ] **Zero rabiscos SVG de produto:** Nenhum placeholder de produto fisico em `<svg>` via codigo (so icones UI pequenos).
+- [ ] **Zero porcentagens ficticias do 21st.dev:** Sem barras `84%` / `92%` / `94%` ou stats inventadas do template.
+- [ ] **Zero `position: fixed` vazando do Hero:** Controles internos usam `relative`/`absolute` — nao sobrepoem capitulos seguintes.
+- [ ] **Zero redundancia de marca/copy no Hero:** Sem marca gigante duplicada se ja esta na Navbar; sem endereco repetido eyebrow + subheadline.
 - [ ] **CTA unico solido na dobra:** Apenas 1 botao solido na cor de destaque primaria acima da dobra.
 
 ---
@@ -48,18 +52,22 @@ Este protocolo e usado pelo **Agente Critico (Supervisor)** nos Nos 2, 3 e 5. At
 - [ ] Todas as imagens, fontes e links carregam corretamente.
 
 ### B. Qualidade Visual, Acabamento Tatil e Anti-IA
-- [ ] **Zero cara de template de IA e zero minimalismo preguicoso:** Passou em 100% de `references/anti-ia.md` (sem blocos chapados sem vida, sem fila de cards iguais, sem achatamento do arsenal).
-- [ ] **Niche Visual Profile respeitado:** Tipografia e hierarquia coerentes com A ou B em toda a pagina.
-- [ ] **Catalogo de produtos fisicos (se aplicavel):** Cards/showcases com imagem + hover rico — **BLOQUEANTE** se for texto-only.
-- [ ] **Zero rabiscos SVG / placeholders geometricos de produto:** Nenhuma foto de produto substituida por SVG wireframe codificado.
-- [ ] **Zero porcentagens ficticias / sobras de template:** Sem barras de progresso inventadas do 21st.dev ou badges genericos.
-- [ ] **Zero buracos de grid / cards orfaos:** Bento fecha 100% por linha; vitrine padrao e multiplo exato das colunas (sem card isolado).
+- [ ] **Zero cara de template de IA e zero minimalismo preguicoso:** Passou em `references/anti-ia.md` (sem blocos chapados, fila de cards iguais ou achatamento do arsenal).
+- [ ] **Niche Visual Profile unico respeitado:** Tipografia/hierarquia coerentes com o Profile ativo em toda a pagina — sem mistura A↔B.
+- [ ] **Prova social contextual (Profile A vs B):** B usa Testimonials/Reviews/Marquee reais (+ link Maps) — nao listas `01/02/03` vazias. A usa curadoria/imprensa/premios/citacoes — **sem** carrossel Google-stars salvo pedido explicito.
+- [ ] **Zero recorte branco em tema dark:** Nenhuma imagem com fundo branco estourado sem tratamento/vinheta/enquadramento escuro.
+- [ ] **Ritmo vertical Hero → Cap. 2:** Continuo (`py-20`–`py-28` desktop), sem buraco vazio excessivo.
+- [ ] **Profile A — obra/projeto first:** Galeria/arquitetura/editorial com obras ou projetos protagonistas — **BLOQUEANTE** se for pagina so de texto / manifesto de palavra solta.
+- [ ] **Catalogo de produtos fisicos (se aplicavel):** Cards/showcases com imagem + hover rico — **BLOQUEANTE** se texto-only.
+- [ ] **Zero rabiscos SVG / placeholders geometricos de produto:** Nenhuma foto substituida por SVG wireframe.
+- [ ] **Zero porcentagens ficticias / sobras de template:** Sem barras inventadas do 21st.dev ou badges genericos.
+- [ ] **Zero buracos de grid / cards orfaos:** Bento fecha 100% por linha; vitrine padrao e multiplo exato das colunas.
 - [ ] **Zero spam de CTA neon em cards:** So 1 CTA solido primario por dobra; CTAs de catalogo usam borda fina + hover.
-- [ ] **Zero `position: fixed` de secao vazando:** Nenhum controle de Hero/capitulo fixo sobrepondo secoes inferiores no scroll.
-- [ ] **Zero duplicacao de marca/horarios/endereco:** Sem headers de marca redundantes; sem horarios repetidos em blocos consecutivos de credibilidade.
-- [ ] **Zero filler conceitual em retail:** Sem bandas manifesto vazias / arte conceitual sem desejo comercial (Profile B).
-- [ ] **Ritmo de capitulos:** Secoes alternam densidade, contraste e composicao mantendo uma unica lingua visual.
-- [ ] **Footer de encerramento:** Fecha a pagina com contraste limpo e CTA claro.
+- [ ] **Zero `position: fixed` de secao vazando:** Nenhum widget de secao fixo sobrepondo capitulos inferiores.
+- [ ] **Zero duplicacao de marca/horarios/endereco:** Sem headers redundantes; sem horarios repetidos em blocos consecutivos.
+- [ ] **Zero filler conceitual em retail (Profile B):** Sem bandas manifesto vazias sem desejo comercial.
+- [ ] **Ritmo de capitulos:** Densidade/contraste/composicao variam mantendo uma lingua visual.
+- [ ] **Footer de encerramento:** Contraste limpo e CTA claro.
 
 ### C. Motion, Efeitos e Interacao
 - [ ] **Proposito claro:** Todo movimento cumpre Guide, Connect ou Respond.
