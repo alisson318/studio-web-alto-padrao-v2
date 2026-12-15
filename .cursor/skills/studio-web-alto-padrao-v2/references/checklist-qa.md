@@ -14,10 +14,13 @@ Este protocolo e usado pelo **Agente Critico (Supervisor)** nos Nos 2, 3 e 5. At
 ## Gate 1 - Auditoria de Plano (Final do No 2, antes do Checkpoint Humano 1)
 
 - [ ] **Evidencia real nos Scouts:** As decisoes citam URLs reais pesquisadas de cliente, concorrentes e referencias? Zero teatro de pesquisa?
-- [ ] **Assinatura visual vs. Cliche:** A paleta e a tipografia fogem do obvio do nicho?
+- [ ] **Niche Visual Profile cravado:** Profile A (Editorial/High-Ticket) ou Profile B (Retail/Product/Games/Tech) esta declarado e coerente com o nicho? Tipografia alinhada (serif ok em A; sans/display obrigatoria em B — sem broadsheet default)?
+- [ ] **Assinatura visual vs. Cliche:** A paleta e a tipografia fogem do obvio do nicho **sem** forcar cara de arquitetura/editorial em retail?
 - [ ] **Zero ambiguidade:** Fontes exatas, escala tipografica, codigos hex, grid e espacamentos estao cravados?
 - [ ] **Copy real do Hero pronta (no idioma pedido):** Headline, Subheadline, CTA principal e titulos dos capitulos estao escritos com linguagem humana e especifica?
-- [ ] **Arsenal Visual & Estrategia de Midia:** Ha definicao clara de componentes de impacto (21st.dev MCP ou fallback) e origem real das imagens/videos?
+- [ ] **Arsenal Visual (Anti-Flatten):** Ha definicao clara de componentes de impacto (21st.dev MCP ou fallback) com compromisso de **preservar** riqueza/micro-interacoes (so adaptar paleta + copy)?
+- [ ] **Estrategia de Midia & Catalogo:** Origem real das imagens/videos? Se produtos fisicos: catalogo visual com cards/imagens + hover (nao texto-only)?
+- [ ] **Anti-filler Profile B:** Em retail/comercial, o plano evita faixas manifesto/conceito vazias (ex: uma palavra gigante sem produto/CTA)?
 - [ ] **Flow narrativo logico:** Identidade -> Credibilidade -> Desejo -> Exploracao -> Seguranca -> Acao?
 
 ---
@@ -25,7 +28,8 @@ Este protocolo e usado pelo **Agente Critico (Supervisor)** nos Nos 2, 3 e 5. At
 ## Gate 2 - Auditoria do Hero (Final do No 3, antes do Checkpoint Humano 2)
 
 - [ ] **Clareza em 3 segundos:** Fica obvio quem e a marca, o que oferece e qual o proximo passo?
-- [ ] **Impacto e acabamento tatil:** O Hero tem presenca de agencia (nao parece vazio ou generico)?
+- [ ] **Impacto e acabamento tatil:** O Hero tem presenca de agencia (nao parece vazio, generico ou wireframe achatado de um componente 21st)?
+- [ ] **Profile coerente:** Tipografia e clima batem com Profile A ou B (sem serifa editorial default em games/retail/tech)?
 - [ ] **Hierarquia em 3 niveis:** Contraste claro entre Primary, Secondary e Tertiary?
 - [ ] **Composicao acima da dobra:** Equilibrado em desktop (1440x900 / 1280x800) e mobile (390x844)?
 
@@ -39,14 +43,18 @@ Este protocolo e usado pelo **Agente Critico (Supervisor)** nos Nos 2, 3 e 5. At
 - [ ] Todas as imagens, fontes e links carregam corretamente.
 
 ### B. Qualidade Visual, Acabamento Tatil e Anti-IA
-- [ ] **Zero cara de template de IA e zero minimalismo preguicoso:** Passou em 100% de `references/anti-ia.md` (sem blocos chapados sem vida, sem fila de cards iguais).
+- [ ] **Zero cara de template de IA e zero minimalismo preguicoso:** Passou em 100% de `references/anti-ia.md` (sem blocos chapados sem vida, sem fila de cards iguais, sem achatamento do arsenal).
+- [ ] **Niche Visual Profile respeitado:** Tipografia e hierarquia coerentes com A ou B em toda a pagina.
+- [ ] **Catalogo de produtos fisicos (se aplicavel):** Cards/showcases com imagem + hover rico — **BLOQUEANTE** se for texto-only.
+- [ ] **Zero filler conceitual em retail:** Sem bandas manifesto vazias / arte conceitual sem desejo comercial (Profile B).
 - [ ] **Ritmo de capitulos:** Secoes alternam densidade, contraste e composicao mantendo uma unica lingua visual.
 - [ ] **Footer de encerramento:** Fecha a pagina com contraste limpo e CTA claro.
 
 ### C. Motion, Efeitos e Interacao
 - [ ] **Proposito claro:** Todo movimento cumpre Guide, Connect ou Respond.
+- [ ] **Arsenal nao achatado:** Micro-interacoes/profundidade dos componentes 21st / open-source foram preservadas.
 - [ ] **Efeitos Assinatura / Creative Coding:** Fluidez a 60fps e fallback mobile funcional.
-- [ ] **Interacoes vivas:** Todos os botoes, links e menus tem hover/focus/clique claros.
+- [ ] **Interacoes vivas:** Todos os botoes, links, menus e cards de produto tem hover/focus/clique claros.
 - [ ] **Acessibilidade:** `prefers-reduced-motion` respeitado e nenhum conteudo preso em `opacity: 0`.
 
 ### D. Responsividade Real
